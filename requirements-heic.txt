@@ -1,0 +1,2 @@
+# 選用：要讀 iPhone 的 HEIC 照片才需要。安裝方式：  pip install -r requirements-heic.txt
+pillow-heif

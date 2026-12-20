@@ -1,0 +1,5 @@
+# 版本範圍 = 我實際測過的範圍。pip 會依你的 Python 版本，自動挑能用的最新版本。
+streamlit>=1.50,<1.70
+pillow>=10.0,<14
+anthropic>=2.10,<3
+python-dotenv>=1.0,<2

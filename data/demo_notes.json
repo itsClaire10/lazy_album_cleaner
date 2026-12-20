@@ -1,0 +1,99 @@
+{
+  "027f17d83b367c1a": {
+    "category": "美食與餐廳",
+    "title": "台北拉麵店推薦清單",
+    "summary": "- 這是一則整理台北拉麵店的社群貼文\n- 適合想找下一餐的人收藏\n- 出發前記得先確認營業時間",
+    "keywords": [
+      "拉麵",
+      "台北",
+      "餐廳",
+      "美食"
+    ],
+    "todo": "",
+    "file": "sample_1.png",
+    "path": "sample_screenshots/sample_1.png",
+    "model": "示範資料",
+    "analyzed_at": "2026-11-19 10:06",
+    "demo": true
+  },
+  "dac9f070de363c91": {
+    "category": "課堂筆記",
+    "title": "供給與需求：第五週",
+    "summary": "- 課堂投影片，主題是供給與需求\n- 屬於第五週的上課內容\n- 適合考前複習時回頭翻",
+    "keywords": [
+      "供給",
+      "需求",
+      "經濟學",
+      "第五週"
+    ],
+    "todo": "",
+    "file": "sample_2.png",
+    "path": "sample_screenshots/sample_2.png",
+    "model": "示範資料",
+    "analyzed_at": "2026-11-19 10:05",
+    "demo": true
+  },
+  "269138a86f4bdc09": {
+    "category": "聊天紀錄",
+    "title": "今晚七點見面",
+    "summary": "- 朋友約今晚七點碰面\n- 需要確認地點與是否準時到",
+    "keywords": [
+      "約會",
+      "今晚",
+      "七點"
+    ],
+    "todo": "今晚 19:00 碰面",
+    "file": "sample_3.png",
+    "path": "sample_screenshots/sample_3.png",
+    "model": "示範資料",
+    "analyzed_at": "2026-11-19 10:04",
+    "demo": true
+  },
+  "f95daca405517bc9": {
+    "category": "學習資源",
+    "title": "實習申請五個小技巧",
+    "summary": "- 社群貼文分享申請實習的 5 個建議\n- 適合準備履歷與面試前參考",
+    "keywords": [
+      "實習",
+      "履歷",
+      "求職"
+    ],
+    "todo": "",
+    "file": "sample_4.png",
+    "path": "sample_screenshots/sample_4.png",
+    "model": "示範資料",
+    "analyzed_at": "2026-11-19 10:03",
+    "demo": true
+  },
+  "3014e4a70d9e957b": {
+    "category": "課堂筆記",
+    "title": "期中考範圍：第 1 到第 4 章",
+    "summary": "- 白板照片，寫著期中考範圍\n- 範圍是第 1 章到第 4 章\n- 要安排時間複習這四章",
+    "keywords": [
+      "期中考",
+      "考試範圍",
+      "白板"
+    ],
+    "todo": "複習第 1～4 章（期中考前）",
+    "file": "sample_5.png",
+    "path": "sample_screenshots/sample_5.png",
+    "model": "示範資料",
+    "analyzed_at": "2026-11-19 10:02",
+    "demo": true
+  },
+  "dde40d10e9d5b223": {
+    "category": "迷因與搞笑",
+    "title": "好像在說我的迷因",
+    "summary": "- 搞笑迷因圖，沒有需要記錄的資訊\n- 可以考慮直接刪除",
+    "keywords": [
+      "迷因",
+      "搞笑"
+    ],
+    "todo": "",
+    "file": "sample_6.png",
+    "path": "sample_screenshots/sample_6.png",
+    "model": "示範資料",
+    "analyzed_at": "2026-11-19 10:01",
+    "demo": true
+  }
+}
