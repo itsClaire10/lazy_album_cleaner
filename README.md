@@ -125,7 +125,7 @@ pip install -r requirements-heic.txt
 ## 已知限制
 
 - 目前以電腦操作為主，不支援手機直接使用（程式讀的是電腦上的資料夾）。
-- 開發與測試環境：macOS ＋ Chrome。另外以自動化測試驗證過 Python 3.10／3.12、Streamlit 1.50／1.68。**Windows 沒有在真機上測試**（程式依 Windows 的做法撰寫並盡量檢查過），若遇到問題請回報。
+- 開發與測試環境：macOS ＋ Chrome。另外以自動化測試驗證過 Python 3.10／3.12、Streamlit 1.50／1.68。Windows 已由同學在真機上測試：新安裝 Python（勾選 Add Python to PATH）後，點兩下 start_windows.bat 可正常啟動；若遇到問題請回報。
 - 鍵盤左右鍵是靠一小段 JavaScript 做的；如果日後 Streamlit 改版而失效，畫面上的按鈕仍然可以用。
 
 ## 交作業或分享前
