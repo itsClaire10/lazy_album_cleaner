@@ -1,0 +1,14 @@
+# 主題色（取自背景圖的米白與淺藍）。Streamlit 會自動讀取，要在專案資料夾裡執行 streamlit run 才會生效。
+[theme]
+base = "light"
+primaryColor = "#4F7C95"
+backgroundColor = "#FCF9EE"
+secondaryBackgroundColor = "#E3EDF2"
+textColor = "#2F4858"
+font = "sans serif"
+
+[server]
+showEmailPrompt = false   # 第一次執行時，不要在終端機問 email
+
+[browser]
+gatherUsageStats = false  # 不回傳使用統計
