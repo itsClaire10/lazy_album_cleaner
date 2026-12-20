@@ -1,3 +1,21 @@
+## 快速啟動
+
+需要 Python 3.10 以上（Windows 安裝時請勾選 Add Python to PATH）。
+
+**Windows：** 點兩下 `start_windows.bat`。若出現「Windows 已保護您的電腦」，按「其他資訊」→「仍要執行」。
+
+**Mac：** 點兩下 `start_mac.command`。若被系統阻擋，到「系統設定 → 隱私權與安全性」按「仍要打開」。從 GitHub 下載的 zip 可能無法點兩下執行，請改用下面的備用方法。
+
+**備用方法（兩種系統都適用）：** 在程式資料夾開啟終端機（Windows 為命令提示字元），輸入：
+
+    pip install -r requirements.txt
+    python -m streamlit run app.py
+
+（Mac 請用 `python3`；Windows 若 `python` 無法執行，請改用 `py`。）
+
+瀏覽器開啟後，在路徑欄貼上 `sample_screenshots` 資料夾的路徑，就能試玩。只有「AI 整理」需要自己的 Anthropic API 金鑰，沒有金鑰不影響其他功能。
+
+---
 # 📱 懶人相簿整理器
 
 **滑一滑清照片，AI 幫你留重點。**
