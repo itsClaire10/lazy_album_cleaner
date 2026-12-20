@@ -1,0 +1,6 @@
+.env
+data/notes.json
+__pycache__/
+data/id_cache.json
+data/drafts.json
+data/reviewed.json
